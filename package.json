@@ -1,0 +1,17 @@
+{
+  "name": "rohit-rao-portfolio",
+  "version": "1.0.0",
+  "description": "AI-powered terminal portfolio for Rohit Rao",
+  "main": "portfolio.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve .",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["portfolio", "ai", "terminal", "rag", "vector-embeddings"],
+  "author": "Rohit Rao",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  }
+}

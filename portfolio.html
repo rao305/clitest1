@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Portfolio - Terminal Style</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="desktop">
+        <div class="terminal-window">
+            <div class="window-controls">
+                <div class="control close"></div>
+                <div class="control minimize"></div>
+                <div class="control maximize"></div>
+            </div>
+            <div class="title-bar">
+                <span class="title">📁 rohit's resume assistant — zsh</span>
+            </div>
+            <div class="terminal-content">
+                <div class="output">
+                    <div class="line">Welcome to My Portfolio</div>
+                    <div class="line"></div>
+                    <div class="line">Name: <span class="highlight">Rohit Rao</span></div>
+                    <div class="line"></div>
+                    <div class="line">Hey! I'm a sophomore majoring in Computer Science at Purdue University,</div>
+                    <div class="line">with a deep focus in AI systems and deep learning as my concentration.</div>
+                    <div class="line"></div>
+                    <div class="line">This LLM-powered portfolio website blends my interest in AI architectures (like RAG</div>
+                    <div class="line">pipelines) with design-forward development.</div>
+                    <div class="line"></div>
+                    <div class="line">Ask me anything!</div>
+                </div>
+                <div class="input-line">
+                    <span class="prompt">rohitrao@gmail.com root %</span>
+                    <input type="text" class="terminal-input" placeholder="Tell me about yourself?" autofocus>
+                    <span class="cursor">|</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dock -->
+        <div class="dock">
+            <div class="dock-item">
+                <a href="resume.pdf" target="_blank" title="Resume">
+                    <div class="icon resume-icon">📄</div>
+                </a>
+            </div>
+            <div class="dock-item">
+                <a href="https://linkedin.com/in/rohitrao" target="_blank" title="LinkedIn">
+                    <div class="icon linkedin-icon">💼</div>
+                </a>
+            </div>
+            <div class="dock-item">
+                <a href="mailto:rohitrao@gmail.com" title="Email">
+                    <div class="icon email-icon">📧</div>
+                </a>
+            </div>
+            <div class="dock-item">
+                <a href="https://github.com/rohitrao" target="_blank" title="GitHub">
+                    <div class="icon github-icon">⚡</div>
+                </a>
+            </div>
+            <div class="dock-item">
+                <a href="https://calendly.com/rohitrao" target="_blank" title="Book a Call">
+                    <div class="icon calendar-icon">📅</div>
+                </a>
+            </div>
+            <div class="dock-item">
+                <div class="icon terminal-icon">⚫</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
