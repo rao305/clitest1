@@ -13,10 +13,11 @@ body {
 .desktop {
     width: 100vw;
     height: 100vh;
-    background: linear-gradient(135deg, #ff6b35, #f7931e, #764ba2);
-    background-image: url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+    background: linear-gradient(135deg, rgba(255, 107, 53, 0.3), rgba(247, 147, 30, 0.3), rgba(118, 75, 162, 0.3));
+    background-image: url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&auto=format&fit=crop&w=2532&q=80');
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
     display: flex;
     align-items: center;
     justify-content: center;

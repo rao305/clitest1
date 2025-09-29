@@ -11,8 +11,8 @@ class TerminalPortfolio {
             experience: this.showExperience.bind(this),
             education: this.showEducation.bind(this),
             clear: this.clearTerminal.bind(this),
-            linkedin: () => window.open('https://linkedin.com/in/rohitrao', '_blank'),
-            github: () => window.open('https://github.com/rohitrao', '_blank'),
+            linkedin: () => window.open('https://www.linkedin.com/in/rohit-r-b56b3828a/', '_blank'),
+            github: () => window.open('https://github.com/rao305', '_blank'),
             email: () => window.location.href = 'mailto:rohitrao@gmail.com',
             resume: () => window.open('resume.pdf', '_blank'),
             calendar: () => window.open('https://calendly.com/rohitrao', '_blank')
@@ -240,8 +240,8 @@ Purdue University | 2023-2027 (Sophomore)
 <span class="highlight">Contact Information</span>
 
 📧 Email: rohitrao@gmail.com
-💼 LinkedIn: linkedin.com/in/rohitrao
-🔗 GitHub: github.com/rohitrao
+💼 LinkedIn: linkedin.com/in/rohit-r-b56b3828a/
+🔗 GitHub: github.com/rao305
 📅 Schedule a Call: calendly.com/rohitrao
 📄 Resume: Available via resume.pdf
 📍 Location: San Francisco, California
