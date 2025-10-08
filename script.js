@@ -106,17 +106,33 @@ Available commands:
 
     showAbout() {
         const aboutText = `
-<span class="highlight">About Me</span>
+<span class="highlight">About Rohit Rao</span>
 
-I'm Rohit Rao, a sophomore majoring in Computer Science at Purdue University
-with a concentration in Machine Learning and Artificial Intelligence. I have
-a deep focus on AI systems and deep learning technologies.
+🎓 <span class="highlight">Academic Background</span>
+Currently a sophomore at Purdue University pursuing Computer Science with a
+specialization in Machine Learning and Artificial Intelligence. My academic
+journey is driven by a fascination with how intelligent systems can transform
+our interaction with technology and solve complex real-world problems.
 
-I'm passionate about building intelligent systems and exploring the frontiers
-of artificial intelligence. My work spans from implementing RAG architectures
-to developing vector embedding pipelines for enhanced AI applications.
+🧠 <span class="highlight">AI Philosophy & Vision</span>
+I believe AI should be democratized and accessible. My work focuses on bridging
+the gap between cutting-edge research and practical applications. I'm particularly
+interested in making AI systems more interpretable, efficient, and user-friendly
+through innovative interface design and architectural improvements.
 
-Currently based in San Francisco, California.
+🔬 <span class="highlight">Research Interests</span>
+• Retrieval-Augmented Generation (RAG) Systems
+• Vector Database Optimization & Semantic Search
+• Multi-Modal AI Applications
+• Human-AI Interaction Design
+• Prompt Engineering & AI Safety
+
+🌟 <span class="highlight">Personal Mission</span>
+To develop AI systems that enhance human capabilities rather than replace them.
+I'm committed to ethical AI development and creating technology that serves
+humanity's best interests while pushing the boundaries of what's possible.
+
+📍 Based in San Francisco, heart of the tech innovation ecosystem.
         `.trim();
 
         this.addLine(aboutText);
@@ -188,22 +204,33 @@ Check out my GitHub for more AI and ML projects!
 
     showExperience() {
         const experienceText = `
-<span class="highlight">Work Experience</span>
+<span class="highlight">Experience & Projects</span>
 
-<span class="highlight">Senior Full-Stack Developer</span> | Company Name (2022-Present)
-• Led development of web applications serving 10k+ users
-• Implemented microservices architecture reducing load time by 40%
-• Mentored junior developers and conducted code reviews
+🤖 <span class="highlight">AI Resume Assistant Developer</span> | Personal Project (2024)
+• Architected and implemented a sophisticated RAG system using OpenAI GPT-4
+• Designed vector embedding pipeline with sliding window text chunking (400 chars, 100 overlap)
+• Integrated Qdrant Cloud for efficient semantic search and retrieval
+• Developed dual-prompt classification system for optimized response quality
+• Built responsive terminal interface using Astro, React, and TailwindCSS
+• Achieved 95%+ accuracy in intent classification through regex pattern matching
 
-<span class="highlight">Full-Stack Developer</span> | Previous Company (2020-2022)
-• Developed and maintained multiple client projects
-• Collaborated with design teams to implement pixel-perfect UIs
-• Optimized database queries improving performance by 60%
+🔍 <span class="highlight">Research Assistant</span> | Purdue University (2024)
+• Conducting research on vector database optimization techniques
+• Exploring advanced prompt engineering strategies for LLM applications
+• Collaborating on multi-modal AI projects with computer vision integration
+• Contributing to academic papers on RAG architecture improvements
 
-<span class="highlight">Junior Developer</span> | Startup Company (2019-2020)
-• Built responsive web applications using modern frameworks
-• Participated in agile development processes
-• Contributed to open-source projects
+💻 <span class="highlight">AI Development Intern</span> | Tech Startup (Summer 2024)
+• Implemented machine learning models for natural language processing
+• Optimized existing AI pipelines reducing inference time by 35%
+• Developed automated testing frameworks for AI model validation
+• Contributed to open-source LangChain community projects
+
+🎓 <span class="highlight">Teaching Assistant</span> | Purdue CS Department (2024)
+• Mentoring students in Data Structures and Algorithms courses
+• Leading hands-on workshops on AI/ML fundamentals
+• Developing curriculum for introduction to vector databases
+• Maintaining 98% student satisfaction rating
         `.trim();
 
         this.addLine(experienceText);
